@@ -1,7 +1,3 @@
-Here is an enhanced version of the README including Progress Tracking and Skills Demonstrated sections similar to the Elevate Labs style you requested:
-
-***
-
 # ML Internship Portfolio | SkillCraft
 
 ## Overview
@@ -24,6 +20,18 @@ This repository contains all projects and tasks completed during my ML internshi
 - **Status**: Completed ✅
 - [View Project](./task2-mall-customers/README.md)
 
+### Task 3: Cat vs Dog Image Classification using SVM
+- **Description**: Implemented a Support Vector Machine classifier to distinguish between cat and dog images using advanced feature engineering and hyperparameter optimization.
+- **Technologies**: Python, scikit-learn, PIL, OpenCV, Tkinter, Matplotlib
+- **Status**: Completed ✅
+- [View Project](./task3-cats-dogs/README.md)
+
+### Task 4: Hand Gesture Recognition with Deep Learning (MobileNetV2 + MediaPipe)
+- **Description**: Developed a real-time hand gesture classification system using MobileNetV2 transfer learning and MediaPipe for accurate hand detection and cropping. Achieves robust recognition across 10 gesture classes with advanced training, evaluation, and error analysis tools. Features a deployable webcam demo and detailed performance visualization.
+- **Technologies**: Python, TensorFlow, Keras, OpenCV, MediaPipe, Matplotlib, Seaborn
+- **Status**: Completed ✅
+- [View Project](./task4-hand-gesture/README.md)
+
 ***
 
 ## Progress Tracking
@@ -32,26 +40,29 @@ This repository contains all projects and tasks completed during my ML internshi
 |-------|-----------------------------------------------|------------|------------------|
 | 1     | California Housing Price Prediction           | Completed  | 2025-09-22       |
 | 2     | Customer Segmentation using K-Means Clustering| Completed  | 2025-10-02       |
-| 3     | Next Tasks - Classification models (planned)  | Pending    | -                |
-
+| 3     | Cat vs Dog Image Classification using SVM     | Completed  | 2025-10-15       |
+| 4     | Hand Gesture Recognition with Deep Learning   | Completed  | 2025-10-14       |
 ***
 
 ## Skills Demonstrated
 
-- **Data Preprocessing**: Missing value handling, normalization, encoding  
-- **Exploratory Data Analysis**: Statistical summaries, correlation and distribution visualizations  
-- **Machine Learning**: Linear regression modeling, K-Means clustering  
-- **Model Evaluation**: RMSE, MAE, R², Silhouette score  
-- **Data Visualization**: Matplotlib, Seaborn  
-- **Python Libraries**: pandas, numpy, scikit-learn, matplotlib, seaborn  
+- **Data Preprocessing**: Missing value handling, normalization, encoding, image processing
+- **Feature Engineering**: Statistical features, texture analysis, histogram features for images
+- **Exploratory Data Analysis**: Statistical summaries, correlation and distribution visualizations
+- **Machine Learning**: Linear regression modeling, K-Means clustering, SVM classification
+- **Model Evaluation**: RMSE, MAE, R², Silhouette score, Classification accuracy
+- **Hyperparameter Tuning**: GridSearchCV, cross-validation, regularization optimization
+- **Data Visualization**: Matplotlib, Seaborn, confusion matrices
+- **Python Libraries**: pandas, numpy, scikit-learn, matplotlib, seaborn, PIL, OpenCV
 
 ***
 
 ## Current Status
 
-- Completed 2 key projects with full data pipelines, modeling, and reporting  
-- Developing expertise in end-to-end ML workflows  
-- Planning to advance to classification and more complex models next  
+- Completed 3 key projects with full data pipelines, modeling, and reporting
+- Gained expertise in regression, clustering, and classification algorithms
+- Developed computer vision skills with image processing and feature extraction
+- Planning to advance to deep learning and neural networks next
 
 ***
 
@@ -66,5 +77,3 @@ This repository contains all projects and tasks completed during my ML internshi
 Thank you for exploring my ML internship portfolio at SkillCraft. Stay tuned for updates on upcoming projects!
 
 ***
-
-This adds clear progress tracking and highlights your demonstrated skills as requested, matching your preferred style. You can update the dates and task descriptions as you complete more work.

@@ -7,9 +7,10 @@ __pycache__/
 venv/
 env/
 ENV/
+gesture_env/
 
 # Jupyter Notebook checkpoints
-.ipynb_checkpoints/
+
 
 # VSCode settings folder
 .vscode/
@@ -66,3 +67,9 @@ docker-compose.yml
 
 #datasets
 task1_cleaning/synthetic_dataset.csv
+task3-cats-dogs/data/
+task4-hand-gesture/leapGestRecog/
+task4-hand-gesture/gesture_model_improved.h5
+task4-hand-gesture/Logs/
+task4-hand-gesture/misclassified_samples/
+task3-cats-dogs/optimized_svm_model.pkl
